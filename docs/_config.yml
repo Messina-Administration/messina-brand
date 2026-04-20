@@ -1,0 +1,12 @@
+title: Messina Brand Kit
+description: The Freezer — Gelato Messina brand guidelines + assets.
+url: ""
+
+# Disable Jekyll entirely — we ship static HTML.
+# A .nojekyll file in this folder also signals this to GitHub Pages.
+theme: null
+plugins: []
+
+# Allow files/folders with special characters (spaces, parens) in /assets
+include:
+  - "assets"
